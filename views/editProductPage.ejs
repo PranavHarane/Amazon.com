@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title> <% title %></title>
+    <link rel="stylesheet" href="/stylesheets/createproduct.css">
+</head>
+<body>
+    <main class="main">
+        <div class="createproduct">
+            <h2>Edit the Product</h2>
+            <hr>
+            <form action="/product/editProduct/<%= product._id %>" method="post" enctype="multipart/form-data">
+                <h2>1] Product Details</h2>
+                <p id="product-image">Product Image:</p>
+                <input class="input" id="select-button" type="file" value="Select File" name="image">
+                <textarea class="input" id="product-description" placeholder="Write Description for Product" name="description"><%= product.description %></textarea>
+                <input class="input" type="text" placeholder="Brand URL" name="brandURL" value="<%= product.brandURL %>">
+                <input class="input" type="text" placeholder="Product Price" name="price" value="<%= product.price %>">
+
+                <h2>2] Specification Details</h2>
+                <div class="specification">
+                <h3>Colors</h3>
+                <div class="colors">
+                    <% for(let i = 0; i<3; i++) { %>
+                        <% let colortext = ""; %>
+                        <% if(product.color[i]){ %>
+                            <% colortext = product.color[i]; %>
+                        <% } %>
+                        <input class="input" type="text" placeholder="Option1" name="color" value="<%= colortext %>">
+                        <% colortext = "" %>
+                        <% } %>
+                    </div>
+                </div>
+                <div class="specification">
+                <h3>Sizes</h3>
+                <div class="size">   
+                    <% for(let i = 0; i<3; i++) { %>
+                        <% let sizetext = ""; %>
+                        <% if(product.size[i]){ %>
+                            <% sizetext = product.size[i]; %>
+                        <% } %>
+                        <input class="input" type="text" placeholder="Option1" name="size" value="<%= sizetext %>">
+                        <% sizetext = "" %>
+                        <% } %>
+                    </div>
+                </div>
+                <div class="specification">
+                <h3>Styles</h3>
+                <div class="style">
+                    <% for(let i = 0; i<3; i++) { %>
+                        <% let styletext = ""; %>
+                        <% if(product.style[i]){ %>
+                            <% styletext = product.style[i]; %>
+                        <% } %>    
+                        <input class="input" type="text" placeholder="Option1" name="style" value="<%= styletext %>">
+                        <% styletext = ""; %>
+                        <% } %>
+                    </div>
+                </div>
+
+                <h2>3] More Details</h2>
+                <div class="more-details">
+                    <div class="detail">
+                        <h3>Brand :</h3>
+                        <input class="input" type="text" placeholder="Brand Name" name="brand" value="<%= product.brand %>">
+                    </div>
+                    <div class="detail">
+                        <h3>Operating System :</h3>
+                        <input class="input" type="text" placeholder="Operating System" name="operatingSystem" value="<%= product.operatingSystem %>">
+                    </div>
+                    <div class="detail">
+                        <h3>Ram Memory :</h3>
+                        <input class="input" type="text" placeholder="Ram Memory" name="ramMemory" value="<%= product.ramMemory %>">
+                    </div>
+                    <div class="detail">
+                        <h3>CPU Model :</h3>
+                        <input class="input" type="text" placeholder="CPU Model" name="CPUModel" value="<%= product.CPUModel %>">
+                    </div>
+                    <div class="detail">
+                        <h3>CPU Size :</h3>
+                        <input class="input" type="text" placeholder="CPU Size" name="CPUSize" value="<%= product.CPUSize %>">
+                    </div>
+                    <div class="detail">
+                        <h3>Memory  Storage :</h3>
+                        <input class="input" type="text" placeholder="Memory Storage" name="memoryStorage" value="<%= product.memoryStorage %>">
+                    </div>
+                </div>
+
+                <h2>4] About Item</h2>
+                <div class="about-item">
+                    <% for(let i = 0; i<5; i++) { %>
+                        <% let abouttext = ""; %>
+                        <% if(product.about[i]){ %>
+                            <% abouttext = product.about[i]; %>
+                        <% } %>
+                    <div class="detail ">
+                        <textarea class="input about-points" placeholder="Write about item" name="about"><%= abouttext %></textarea>
+                    </div>
+                    <% abouttext = ""; %>
+                    <% } %>
+                </div>
+
+                <input class=" input submit-button" type="submit" value="Update Product">
+            </form>
+        </div>
+    </main>
+</body>
+</html>

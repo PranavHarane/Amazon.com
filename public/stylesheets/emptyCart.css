@@ -1,0 +1,82 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.cart-page{
+   height: 90vh;
+   width: 99vw;
+   background-color: rgb(209, 222, 222);
+   display: flex;
+   flex-direction: column;
+   justify-content: start;
+   align-items: center;
+   gap: 30px;
+}
+
+.empty-cart{
+    background-color: white;
+    height: 40vh;
+    width: 96%;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.empty-cart-image{
+    height: 90%;
+    width: 28%;
+    margin-left: 40px;
+}
+
+.description{
+    height: 90%;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 10px;
+}
+
+.description #deals{
+    text-decoration: none;
+    color: rgb(34, 128, 190);
+}
+
+.buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.signin{
+    background-color: rgb(255, 225, 0);
+    border-radius: 20px;
+    padding: 8px 12px;
+    text-decoration: none;
+    color: black;
+}
+
+.signup{
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 7px 11px;
+    text-decoration: none;
+    color: black;
+}
+
+.empty-box{
+    height: 14vh;
+    width: 96%;
+    background-color: white;
+}
+
+.note{
+    color: rgb(49, 49, 49);
+    width: 80vw;
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/stylesheets/signup.css">
+    <link rel="stylesheet" href="/stylesheets/flashMess.css">
+</head>
+<body>
+
+    <% if(message.length > 0){ %>
+        <div class="flash">
+            <span class="mess"><%= message %></span>
+        </div>
+    <% } %>
+
+    <div class="signup-part">
+        <img src="../images/indexPageImages/amazon_logo3.png">
+        <div class="signup">
+            <p class="heading">Create account</p>
+            <form class="signup-form" action="/user/userSignup" method="post">
+                <p>Your name</p>
+                <div class="input-box">
+                    <input class="input" type="text" placeholder="First and last name" name="fullname">
+                </div>
+                <p>Email</p>
+                <div class="input-box">
+                    <input class="input" type="email" name="email">
+                </div>
+                <p>Password</p>
+                <div class="input-box">
+                    <input class="input" type="password" placeholder="At least 6 characters" name="password">
+                </div>
+                <p id="pass-condition">Password must be at least 6 characters</p>
+                <input class="submit" type="submit" value="Create your Amazon account">
+            </form>
+            <div class="agree-to-conditions">
+                <p>By continueing you agree to Amazon's 
+                    <a href="/flashMess">Conditions <br>of Use</a> and
+                    <a href="/flashMess">Privacy Notice</a>
+                </p>
+                <a href="">Need help?</a>
+            </div>
+            <div class="signin">
+                <span>Already have an account?</span>
+                <a href="/user/userSigninPage">Sign in</a>
+            </div>
+        </div>
+    </div>
+    <div class="conditions-part">
+        <div class="coditions-privacy-help">
+            <a href="/flashMess">Conditions of Use</a>
+            <a href="/flashMess">Privacy Notice</a>
+            <a href="/flashMess">Help</a>
+        </div>
+        <pre>@ 1996-2025, Amazon.com, Inc. or its affiliates</pre>
+    </div>
+
+    <script src="/javascripts/signin.js"></script>
+    <script src="/javascripts/flashMess.js"></script>
+</body>
+</html>

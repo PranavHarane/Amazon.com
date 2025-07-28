@@ -1,0 +1,158 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.shopping-cart-page{
+   min-height: 90vh;
+   width: 99vw;
+   background-color: rgb(209, 222, 222);
+   display: flex;
+   justify-content: center;
+   align-items: start;
+}
+
+.shopping-cart{
+    min-height: 60%;
+    width: 96%;
+    background-color: white;
+    margin: 25px 0px;
+    padding-bottom: 20px;
+}
+
+.cart-heading{
+    font-size: 30px;
+    margin: 20px 0px 0px 30px;
+}
+
+.price-heading{
+    color: rgb(92, 92, 92);
+    justify-self: end;
+    position: relative;
+    top: 20px;
+    right: 45px;
+}
+
+.product{
+    height: 80%;
+    width: 96%;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    margin: 20px;
+    border-top: 1px solid rgb(183, 183, 183);
+}
+
+.product img{
+    height: 90%;
+    width: 20%;
+    padding-top: 30px;
+}
+
+.details{
+    min-width: 79%;
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    margin: 35px 0px 0px 20px;
+}
+
+.product-details{
+    height: 100%;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.features{
+    font-size: 21px;
+}
+
+.in-stock{
+    color: rgb(22, 119, 20);
+    font-size: 15px;
+}
+
+.specification{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: start;
+    gap: 5px;
+    margin: 8px 0px;
+}
+
+.color , .size , .style{
+    display: flex;
+    gap: 4px;
+}
+
+.bold{
+    font-weight: 600;
+}
+
+.other-options{
+    height: 5%;
+    width: 65%;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.other-options a{
+    color: rgb(29, 123, 199);
+    text-decoration: none;
+}
+
+.change-quantity{
+    font-size: 25px;
+    border: 3px solid rgb(255, 230, 0);
+    border-radius: 20px;
+    padding: 4px 8px;
+    display: flex;
+    align-items: center;
+}
+
+.quantity-element{
+    height: 30px;
+    width: 34px;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    background-color: white;
+}
+
+.product-price{
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.price-order{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
+    margin-right: 40px;
+    gap: 8px;
+}
+
+.subtotal-price{
+    font-size: 22px;
+    justify-self: end;
+    display: flex;
+    gap: 6px;
+    margin-top: 10px;
+}
+
+.price-order button{
+    width: 20%;
+    outline: none;
+    border: none;
+    border-radius: 15px;
+    background-color: rgb(255, 230, 0);
+    padding: 6px 0px;
+}

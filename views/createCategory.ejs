@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title> <% title %></title>
+    <link rel="stylesheet" href="/stylesheets/createproduct.css">
+    <link rel="stylesheet" href="/stylesheets/flashMess.css">
+</head>
+<body>
+
+    <% if(message.length > 0){ %>
+        <div class="flash">
+            <span class="mess"><%= message %></span>
+        </div>
+    <% }%>
+
+    <main class="main">
+        <div class="createproduct">
+            <h2>Create New Category</h2>
+            <hr>
+            <form action="/product/createCategory" method="post" enctype="multipart/form-data">
+                <h2>1] Category Details</h2>
+                <div class="detail">
+                    <h3>Brand :</h3>
+                    <input class="input" type="text" placeholder="Brand Name" name="brand">
+                </div>
+                <div class="detail">
+                    <h3>Category Heading:</h3>
+                    <textarea class="input" id="product-description" placeholder="Write Heading for Category" name="heading"></textarea>
+                </div>
+                <h3 id="product-image">Category Image :</h3>
+                <input class="input" id="select-button" type="file" value="Select File" name="image">
+                <div class="detail">
+                    <h3>Explore Tag :</h3>
+                    <input class="input" type="text" placeholder="Write Explore Tag" name="tag">
+                </div>
+                <input class=" input submit-button" type="submit" value="Create Category">
+            </form>
+        </div>
+    </main>
+    <script src="/javascripts/flashMess.js"></script>
+</body>
+</html>

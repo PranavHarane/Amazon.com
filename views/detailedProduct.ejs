@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/stylesheets/detailedProduct.css">
+</head>
+<body>
+    <div class="product-details-page">
+        <div class="product-image-details">
+            <img src="/images/uploads/<%= product.image %>">
+            <div class="details">
+                <p id="description"><%= product.description %></p>
+                <a class="blue" href="<% product.brandURL %>" target="_main">Visit the <%= product.brand %> Store</a>
+                <div class="ratings-bought">
+                    <a class="blue" id="ratings"><%= product.ratings %> ratings</a>
+                    <div id="bought">
+                        <span class="bold"><%= product.bought %> bought</span>
+                        <p>in past month</p>
+                    </div>
+                </div>
+                <p class="price">$<span><%= product.price %></span></p>
+                <div class="specification-options">
+                    <div class="color">
+                        <div class="color-is">
+                            <span>Color:</span>
+                            <p class="bold" id="current-color"><%= product.color[0] %></p>
+                        </div>
+                        <div class="color-options">
+                            <% product.color.forEach((color) => { %>
+                                <span class="color-option"><%= color %></span>
+                            <% }) %>
+                        </div>
+                    </div>
+                    <div class="size">
+                        <div class="size-is">
+                            <span>Size:</span>
+                            <p class="bold" id="current-size"><%= product.size[0] %> GB</p>
+                        </div>
+                        <div class="size-options">
+                            <% product.size.forEach((size) => { %>
+                                <span class="size-option"><%= size %> GB</span>
+                            <% }) %>
+                        </div>
+                    </div>
+                    <div class="style">
+                        <div class="style-is">
+                            <span>Style:</span>
+                            <p class="bold" id="current-style"><%= product.style[0] %></p>
+                        </div>
+                        <div class="style-options">
+                            <% product.style.forEach((style) => { %>
+                                <span class="style-option"><%= style %></span>
+                            <% }) %>
+                        </div>
+                    </div>
+                    <div class="pattern">
+                        <div class="pattern-is">
+                            <span>Pattern Name:</span>
+                            <p class="bold"><%= product.patternName %></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="more-details">
+                    <div class="info">
+                        <p class="bold">Brand</p>
+                        <span><%= product.brand %></span>
+                    </div>
+                    <div class="info">
+                        <p class="bold">Operating System</p>
+                        <span><%= product.operatingSystem %></span>
+                    </div>
+                    <div class="info">
+                        <p class="bold">Ram Memory Installed Size</p>
+                        <span><%= product.ramMemory %> GB</span>
+                    </div>
+                    <div class="info">
+                        <p class="bold">CPU Model</p>
+                        <span><%= product.CPUModel %></span>
+                    </div>
+                    <div class="info">
+                        <p class="bold">CPU Size</p>
+                        <span><%= product.CPUSize %>GHz</span>
+                    </div>
+                    <div class="info">
+                        <p class="bold">Memory Storage</p>
+                        <span><%= product.memoryStorage %> GB</span>
+                    </div>
+                </div>
+                <div class="all-about-product">
+                    <h2>About this item</h2>
+                    <% product.about.forEach((point) => { %>
+                        <ul>
+                            <li><%= point %></li>
+                        </ul>
+                    <% }) %>
+                </div>
+            </div>
+        </div>
+        <div class="other-details">
+            <p class="price">$<span><%= product.price %></span></p>
+            <p class="in-stock">In Stock</p>
+            <div class="quantity">
+                <span>Quantity:</span>
+                <select name="product-quantity" id="">
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                </select>
+            </div>
+            <a href="/addToCart/<%= product._id %>" class="add-to-cart">Add to cart</a>
+            <a class="buy-now">Buy Now</a>
+            <div class="delivery-details">
+                <div>
+                    <p>Ships from</p>
+                    <p>Amazon.com</p>
+                </div>
+                <div>
+                    <p>Sold by</p>
+                    <p>Amazon.com</p>
+                </div>
+                <div>
+                    <p>Returns</p>
+                    <p class="blue">30-day refund/replacement</p>
+                </div>
+                <div>
+                    <p>Support</p>
+                    <p class="blue">Product support included</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="/javascripts/detailedProduct.js"></script>
+</body>
+</html>

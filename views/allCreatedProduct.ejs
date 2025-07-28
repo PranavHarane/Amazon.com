@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products Page</title>
+    <link rel="stylesheet" href="/stylesheets/allCreatedProduct.css">
+    <link rel="stylesheet" href="/stylesheets/flashMess.css">
+</head>
+<body>
+
+    <% if(message.length > 0){ %>
+        <div class="flash">
+            <span class="mess"><%= message %></span>
+        </div>
+    <% } %>
+
+    <% products.forEach((product) => { %>
+    <div class="product-list">
+        <div class="product">
+            <div class="product-image">
+                <img src="../images/uploads/<%= product.image%>">
+            </div>
+            <div class="product-details">
+                <h3><%= product.brand %></h3>
+                <p><%= product.description %></p>
+                <div class="product-options">
+                    <span>Options:</span>
+                    <p class="count"><%= product.size.length %> sizes</p>
+                </div>
+                <div class="ratings">
+                    <p class="reviews"><%= product.ratings %></p>
+                    <p class="bought gray"><%= product.bought %> bought in past month</p>
+                </div>
+                <p class="price">$<span><%= product.price %></span></p>
+                <div class="delivery">
+                    <p class="date">Patten Name: <%= product.patternName %></p>
+                </div>
+                    <a class="edit-product" href="/product/editProductPage/<%= product._id %>">Edit Product</a>
+            </div>
+        </div>
+    </div>
+    <% }) %>
+
+    <script src="/javascripts/flashMess.js"></script>
+</body>
+</html>

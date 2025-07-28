@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.main{
+    display: flex;
+    gap: 30px;
+}
+
+.access-products{
+    width: 100vw;
+    min-height: 70px;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    border-bottom: 1px solid gray;
+}
+
+.collections{
+    display: flex;
+    gap: 40px;
+}
+
+.collections a{
+    text-decoration: none;
+    color: rgb(255, 47, 47);
+}
+
+.createproduct{
+    min-height: 100vh;
+    width: 50vw;
+    padding-left: 50px;
+    border-left: 1px solid rgb(203, 203, 203);
+}
+
+h2{
+    margin-top: 40px;
+    margin-bottom: 30px;
+}
+
+#product-image{
+    display: inline;
+    font-size: 18px;
+    margin-left: 6px;
+}
+
+#select-button{
+    background-color: rgb(24, 152, 232);
+    width: 25%;
+    border-radius: 10px;
+    padding: 8px;
+}
+
+#product-description{
+    display: block;
+    resize: none;
+    min-height: 60px;
+    min-width: 91%;
+}
+
+.input{
+    font-size: 16px;
+    background-color: rgb(241, 237, 237);
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    margin: 10px 0px 10px 6px;
+    padding: 14px;
+}
+
+.specification{
+    display: flex;
+    flex-direction: column;
+    padding: 8px;
+}
+
+.colors , .size , .style , .detail{
+    display: flex;
+    align-items: center;
+    
+}
+
+.detail h3{
+    width: fit-content
+}
+
+.about-item{
+    display: flex;
+    flex-direction: column;
+}
+
+.about-points{
+    resize: none;
+    min-height: 60px;
+    min-width: 91%;
+}
+
+.submit-button{
+    background-color:  rgb(24, 152, 232);
+    color: white;
+    display: block;
+    border-radius: 10px;
+    margin-top: 20px;
+    padding: 14px 50px;
+}

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title> <% title %></title>
+    <link rel="stylesheet" href="/stylesheets/createproduct.css">
+    <link rel="stylesheet" href="/stylesheets/flashMess.css">
+</head>
+<body>
+
+    <% if(message.length > 0){ %>
+        <div class="flash">
+            <span class="mess"><%= message %></span>
+        </div>
+    <% }%>
+
+    <main class="main">
+        <div class="createproduct">
+            <h2>Create New Product</h2>
+            <hr>
+            <form action="/product/createProduct" method="post" enctype="multipart/form-data">
+                <h2>1] Product Details</h2>
+                <p id="product-image">Product Image:</p>
+                <input class="input" id="select-button" type="file" value="Select File" name="image">
+                <textarea class="input" id="product-description" placeholder="Write Description for Product" name="description"></textarea>
+                <input class="input" type="text" placeholder="Brand URL" name="brandURL">
+                <input class="input" type="text" placeholder="Product Price" name="price">
+
+                <h2>2] Specification Details</h2>
+                <div class="specification">
+                <h3>Colors</h3>
+                    <div class="colors">
+                        <input class="input" type="text" placeholder="Option1" name="color">
+                        <input class="input" type="text" placeholder="Option2" name="color">
+                        <input class="input" type="text" placeholder="Option3" name="color">
+                    </div>
+                </div>
+                <div class="specification">
+                <h3>Sizes</h3>
+                    <div class="size">   
+                        <input class="input" type="text" placeholder="Option1" name="size">
+                        <input class="input" type="text" placeholder="Option2" name="size">
+                        <input class="input" type="text" placeholder="Option3" name="size">
+                    </div>
+                </div>
+                <div class="specification">
+                <h3>Styles</h3>
+                    <div class="style">
+                        <input class="input" type="text" placeholder="Option1" name="style">
+                        <input class="input" type="text" placeholder="Option2" name="style">
+                        <input class="input" type="text" placeholder="Option3" name="style">
+                    </div>
+                </div>
+
+                <h2>3] More Details</h2>
+                <div class="more-details">
+                    <div class="detail">
+                        <h3>Brand :</h3>
+                        <input class="input" type="text" placeholder="Brand Name" name="brand">
+                    </div>
+                    <div class="detail">
+                        <h3>Operating System :</h3>
+                        <input class="input" type="text" placeholder="Operating System" name="operatingSystem">
+                    </div>
+                    <div class="detail">
+                        <h3>Ram Memory :</h3>
+                        <input class="input" type="text" placeholder="Ram Memory" name="ramMemory">
+                    </div>
+                    <div class="detail">
+                        <h3>CPU Model :</h3>
+                        <input class="input" type="text" placeholder="CPU Model" name="CPUModel">
+                    </div>
+                    <div class="detail">
+                        <h3>CPU Size :</h3>
+                        <input class="input" type="text" placeholder="CPU Size" name="CPUSize">
+                    </div>
+                    <div class="detail">
+                        <h3>Memory  Storage :</h3>
+                        <input class="input" type="text" placeholder="Memory Storage" name="memoryStorage">
+                    </div>
+                </div>
+
+                <h2>4] About Item</h2>
+                <div class="about-item">
+                    <div class="detail ">
+                        <textarea class="input about-points" placeholder="Write about item" name="about"></textarea>
+                    </div>
+                    <div class="detail ">
+                        <textarea class="input about-points" placeholder="Write about item" name="about"></textarea>
+                    </div>
+                    <div class="detail ">
+                        <textarea class="input about-points" placeholder="Write about item" name="about"></textarea>
+                    </div>
+                    <div class="detail ">
+                        <textarea class="input about-points"  placeholder="Write about item" name="about"></textarea>
+                    </div>
+                </div>
+
+                <input class=" input submit-button" type="submit" value="Create Product">
+            </form>
+        </div>
+    </main>
+
+    <script src="/javascripts/flashMess.js"></script>
+</body>
+</html>

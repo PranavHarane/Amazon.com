@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %></title>
+    <link rel="stylesheet" href="../stylesheets/shoppingcart.css">
+    <link rel="stylesheet" href="/stylesheets/flashMess.css">
+</head>
+<body>
+
+    <% if(message.length > 0){ %>
+        <div class="flash">
+            <span class="mess"><%= message %></span>
+        </div>
+    <% } %>
+
+    <div class="shopping-cart-page">
+        <div class="shopping-cart">
+            <p class="cart-heading">Shopping Cart</p>
+            <p class="price-heading">Price</p>
+
+            <% user.cart.forEach((product , index) => { %>
+            <div class="product">
+                <img src="../images/uploads/<%= product.image %>">
+                <div class="details">
+                    <div class="product-details">
+                        <p class="features"> <%= product.description %></p>
+                        <span class="in-stock">In Stock</span>
+                        <div class="specification">
+                            <div class="color">
+                                <span class="bold">Color:</span>
+                                <p><%= product.color[0] %></p>
+                            </div>
+                            <div class="size">
+                                <span class="bold">Size:</span>
+                                <p><%= product.size[0] %> GB</p>
+                            </div>
+                            <div class="style">
+                                <span class="bold">Style:</span>
+                                <p><%= product.style[0] %> </p>
+                            </div>
+                        </div>
+                        <div class="other-options">
+                            <div class="change-quantity bold">
+                                <button class="quantity-element" id="decrease<%= index %>">-</button>
+                                <div class="quantity-element" id="quantity<%= index %>">1</div>
+                                <button class="quantity-element" id="increase<%= index %>">+</button>
+                            </div>
+                            <a href="/deleteFromCart/<%= user.email %>/<%= product._id %>">Delete</a>
+                            <a href="/flashMess">Save for later</a>
+                            <a href="/flashMess">Compare with similar items</a>   
+                            <a href="/flashMess">Share</a>
+                        </div>
+                    </div>
+                    <div class="product-price">
+                        $<%= product.price %>
+                    </div>
+                </div>
+            </div>
+            <% }) %>
+
+            <hr>
+            <div class="price-order">
+                <div class="subtotal-price">
+                    <span class="items">Subtotal(<%= user.cart.length %> items): </span>
+                    <% let sum = 0 %>
+                    <% user.cart.forEach((product) => { %>
+                        <% sum = sum + product.price %>
+                        <% }) %>
+                    <p class="price bold" id="checkout-price">$<%= sum %></p>
+                </div>
+                <button>Proceed to checkout</button>
+            </div>    
+        </div>
+    </div>
+
+    <script src="/javascripts/shoppingCart.js"></script>
+    <script src="/javascripts/flashMess.js"></script>
+</body>
+</html>

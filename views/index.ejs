@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/stylesheets/index.css">
+    <link rel="stylesheet" href="/stylesheets/flashMess.css">
+</head>
+<body>
+
+    <% if(message.length > 0){ %>
+        <div class="flash">
+            <span class="mess"><%= message %></span>
+        </div>
+    <% } %>
+
+   <main class="main">
+        <section class="background-image">
+            <div class="amazonin-link">
+                <p>You are on amazon.com. You can also shop on Amazon India for millions of products with fast local delivery.</p>
+                <a class="underline" href="https://www.amazon.in/">Click here to go to amazon.in</a>
+            </div>
+        </section>
+        <section class="categories">
+            <% categories.forEach((category) => {%>
+            <div class="product-category">
+                <div class="category">
+                    <h2 class="category-heading"> <%= category.heading %> </h2>
+                    <div class="image-explore">
+                        <img src="../images/uploads/<%= category.image %>">
+                    </div>
+                <a href="/filteredProducts/<%= category.brand %>"><%= category.tag %></a>
+                </div>
+            </div>
+            <% }) %>
+
+        </section>
+    </main>
+    <script src="/javascripts/index.js"></script>
+    <script src="/javascripts/flashMess.js"></script>
+
+</body>
+</html>

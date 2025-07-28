@@ -1,0 +1,217 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+.blue{
+    color: rgb(42, 139, 188);
+    text-decoration: none;
+}
+
+.bold{
+    font-weight: 600;
+}
+
+.product-details-page{
+    min-height: 100vh;
+    width: 92vw;
+    justify-self: center;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    margin-top: 50px;
+}
+
+.product-image-details{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    gap: 10px;
+}
+
+.product-image-details img{
+    height: 80vh;
+    width: 40%;
+    position: sticky;
+    top: 30px;
+}
+
+.details{
+    height: fit-content;
+    width: 58%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    gap: 6px;
+}
+
+#description{
+    font-size: 24px;
+}
+
+.ratings-bought{
+    display: flex;
+    flex-direction: column;
+    justify-content: baseline;
+    align-items: start;
+    gap: 10px;
+}
+
+.ratings-bought #bought{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.details .price{
+    width: 85%;
+    border-top: 1px solid rgb(207, 207, 207);
+    padding-top: 15px;
+}
+
+.price span{
+    font-size: 26px;
+}
+
+.specification-options{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 14px;
+    margin: 10px 0px;
+}
+
+.color , .size , .style{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.color-is , .size-is , .style-is , .pattern-is{
+    display: flex;
+    justify-content: start;
+    gap: 4px;
+}
+
+.color-options , .size-options , .style-options{
+    display: flex;
+    justify-content: start;
+    gap: 8px;
+}
+
+.color-options span , .size-options span , .style-options span{
+    border: 2px dotted rgb(49, 48, 48);
+    border-radius: 10px;
+    padding: 6px 8px;
+}
+
+.color-options span{
+    min-width: 20%;
+    border: 2px solid rgb(107, 107, 107);
+    font-size: 10px;
+    color: white;
+    text-align: center;
+    padding: 8px 10px;
+    background-color: rgb(155, 78, 226);
+}
+
+.more-details{
+    width: 85%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px 0px;
+    border-top: 1px solid rgb(207, 207, 207);
+}
+
+.info{
+    width: 80%;
+    display: flex;
+    align-items: start;
+    gap: 8px;
+}
+
+.info p{
+    width: 32%;
+}
+
+.all-about-product{
+    width: 85%;
+    border-top: 1px solid rgb(207, 207, 207);
+}
+
+.all-about-product h2{
+    font-size: 22px;
+    margin: 20px 0px 10px 0px;
+}
+
+.all-about-product ul{
+    margin-left: 20px;
+}
+
+.other-details{
+    height: fit-content;
+    width: 150px;
+    border: 1px solid rgb(207, 207, 207);
+    border-radius: 10px;
+    padding: 10px 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    gap: 8px;
+}
+
+.in-stock{
+    color: rgb(20, 120, 20);
+    font-size: 16px;
+}
+
+.quantity{
+    width: 100%;
+    display: flex;
+    gap: 4px;
+} 
+
+.quantity select{
+    width: 20%;
+}
+
+.add-to-cart , .buy-now{
+    background-color: rgb(255, 213, 0);
+    color: black;
+    width: 80%;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 15px;
+    border: none;
+    margin-top: 8px;
+    padding: 8px;
+}
+
+.delivery-details{
+    height: fit-content;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    gap: 6px;
+    margin: 8px 0px;
+}
+
+.delivery-details div{
+    width: 100%;
+    display: flex;
+    gap: 4px;
+}
+
+.delivery-details div p{
+    width: 35%;
+    font-size: 12px;
+}

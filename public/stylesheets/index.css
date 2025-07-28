@@ -1,0 +1,97 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.underline:hover{
+    text-decoration: underline;
+}
+
+.main{
+    height: auto;
+    width: 99%;
+    background-color: rgb(238, 238, 238);
+    justify-self: center;
+}
+
+.background-image{
+    min-height: 300px;
+    width: 100%;
+    background-image: url("../images/indexPageImages/azbackground.jpg"); 
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+
+.amazonin-link{
+    height: 28px;
+    width: 96%;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    margin-bottom: 20px;
+}
+
+.amazonin-link a{
+    color: rgb(41, 123, 194);
+    text-decoration: none;
+    margin-left: 5px;
+}
+
+.categories{
+    height: auto;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 40px;
+    row-gap: 10px;
+    justify-content: start;
+}
+
+.product-category{
+    min-height: 400px;
+    width: 23%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    margin-bottom: 25px;
+}
+
+.category{
+    height: 100%;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: baseline;
+}
+
+.category-heading{
+    text-align: center;
+    margin-top: 6px;
+}
+
+.image-explore{
+    max-height: 300px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: 15px 0px;
+}
+
+.image-explore img{
+    height: 100%;
+    width: 100%;
+}
+
+.product-category a{
+    color: rgb(41, 123, 194);
+    text-decoration: none;
+    margin-bottom: 10px;
+}
