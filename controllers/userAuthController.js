@@ -79,7 +79,6 @@ module.exports.deleteAccount = async (req , res) => {
     let token = req.cookies.token;
     let userInfo = jwt.verify(token , process.env.JWT_SECRET);
     let user = await userModel.findOneAndDelete({email : userInfo.email});
-    console.log(user);
     req.flash("message" , "Your account is deleted succesfully.");
     res.clearCookie("token");
     res.redirect("/");

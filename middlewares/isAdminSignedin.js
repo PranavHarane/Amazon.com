@@ -4,7 +4,8 @@ const adminModel = require("../models/adminModel");
 module.exports = async (req , res , next) => {
     let token = req.cookies.token;
     if(!token){
-        return res.send("You don't have cookie");
+        req.flash("message" , "Something went wrong.");
+        return res.redirect("/");
     }
 
     try{
@@ -12,7 +13,8 @@ module.exports = async (req , res , next) => {
         let admin = await adminModel.findOne({ email : decoded.email})
 
         if(!admin){
-            res.send("You don't have authority to access this page.");
+            req.flash("message" , "You don't have authority to access this page.");
+            return res.redirect("/");
         }
 
         req.admin = admin;
