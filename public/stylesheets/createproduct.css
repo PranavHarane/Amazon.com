@@ -78,8 +78,7 @@ h2{
 
 .colors , .size , .style , .detail{
     display: flex;
-    align-items: center;
-    
+    align-items: center; 
 }
 
 .detail h3{
